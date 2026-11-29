@@ -1,4 +1,4 @@
-# Kavana Backend Engineering Demo
+# Backend Engineering Demo
 
 A portfolio-grade backend demonstration built around a small **Order & Event API**.
 It demonstrates REST APIs, PostgreSQL data modeling, idempotent payment-webhook handling,
